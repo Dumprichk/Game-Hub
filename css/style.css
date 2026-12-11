@@ -266,39 +266,125 @@ body {
     transform: scale(1.08) rotate(-2deg);
 }
 
-.cookie-game .game-icon {
+/* Clicker Games — orange */
+.clicker-game .game-icon {
     background-color: #fff0dc;
     border: 4px solid #c47a32;
     box-shadow: 5px 5px 0 #c47a32;
 }
 
-.snake-game .game-icon {
+.clicker-game .game-button {
+    background-color: #c47a32;
+}
+
+.clicker-game .game-button:hover {
+    background-color: #df984e;
+}
+
+/* Arcade Games — purple */
+.arcade-game .game-icon {
     background-color: #e5ddff;
     border: 4px solid #7554b8;
     box-shadow: 5px 5px 0 #7554b8;
 }
 
-.future-game .game-icon {
+.arcade-game .game-button {
+    background-color: #7554b8;
+}
+
+.arcade-game .game-button:hover {
+    background-color: #9275d0;
+}
+
+/* Puzzle Games — blue */
+.puzzle-game .game-icon {
+    background-color: #dceeff;
+    border: 4px solid #4d8dcc;
+    box-shadow: 5px 5px 0 #4d8dcc;
+}
+
+.puzzle-game .game-button {
+    background-color: #4d8dcc;
+}
+
+.puzzle-game .game-button:hover {
+    background-color: #6fa9e3;
+}
+
+/* Action Games — green */
+.action-game .game-icon {
+    background-color: #ddf5e3;
+    border: 4px solid #399b58;
+    box-shadow: 5px 5px 0 #399b58;
+}
+
+.action-game .game-button {
+    background-color: #399b58;
+}
+
+.action-game .game-button:hover {
+    background-color: #56b873;
+}
+
+/* Racing Games — red */
+.racing-game .game-icon {
+    background-color: #ffe1e1;
+    border: 4px solid #d94b4b;
+    box-shadow: 5px 5px 0 #d94b4b;
+}
+
+.racing-game .game-button {
+    background-color: #d94b4b;
+}
+
+.racing-game .game-button:hover {
+    background-color: #ed6969;
+}
+
+/* Strategy Games — gold */
+.strategy-game .game-icon {
+    background-color: #fff4cc;
+    border: 4px solid #c49a24;
+    box-shadow: 5px 5px 0 #c49a24;
+}
+
+.strategy-game .game-button {
+    background-color: #c49a24;
+}
+
+.strategy-game .game-button:hover {
+    background-color: #dfb83d;
+}
+
+/* Casual Games — gray */
+.casual-game .game-icon {
     background-color: #eeeeee;
-    border: 4px solid #888888;
-    box-shadow: 5px 5px 0 #888888;
+    border: 4px solid #777777;
+    box-shadow: 5px 5px 0 #777777;
 }
 
-.game-info {
-    flex: 1;
+.casual-game .game-button {
+    background-color: #777777;
 }
 
-.game-info h3 {
-    font-size: 32px;
-    color: #222222;
-    margin-bottom: 10px;
+.casual-game .game-button:hover {
+    background-color: #929292;
 }
 
-.game-info p:not(.game-type) {
-    font-family: Arial, sans-serif;
-    font-size: 16px;
-    line-height: 1.5;
-    color: #666666;
+/* General fallback for future/unassigned games */
+.future-game {
+    opacity: 0.75;
+}
+
+.future-game .game-button {
+    background-color: #888888;
+    cursor: default;
+}
+
+.future-game .game-button:hover {
+    background-color: #888888;
+    transform: none;
+    box-shadow: 4px 4px 0 #222222;
 }
 
 .game-button {
@@ -315,43 +401,6 @@ body {
     transition: 0.2s;
 }
 
-.game-button:hover {
-    background-color: #6fa9e3;
-    transform: translate(-2px, -2px);
-    box-shadow: 6px 6px 0 #222222;
-}
-
-.cookie-game .game-button {
-    background-color: #c47a32;
-}
-
-.cookie-game .game-button:hover {
-    background-color: #df984e;
-}
-
-.snake-game .game-button {
-    background-color: #7554b8;
-}
-
-.snake-game .game-button:hover {
-    background-color: #9275d0;
-}
-
-.future-game {
-    opacity: 0.75;
-}
-
-.future-game .game-button {
-    background-color: #888888;
-    cursor: default;
-}
-
-.future-game .game-button:hover {
-    background-color: #888888;
-    transform: none;
-    box-shadow: 4px 4px 0 #222222;
-}
-
 footer {
     padding: 30px;
     text-align: center;
@@ -366,7 +415,6 @@ footer span {
 }
 
 @media screen and (max-width: 768px) {
-
     .navbar {
         flex-direction: column;
         gap: 15px;
@@ -462,11 +510,9 @@ footer span {
     .game-info h3 {
         font-size: 28px;
     }
-
 }
 
 @media screen and (max-width: 450px) {
-
     .hero-title h1 {
         font-size: 40px;
     }
@@ -495,13 +541,9 @@ footer span {
     .game-count {
         font-size: 11px;
     }
-
 }
 
-/* =========================
-ABOUT PAGE
-========================= */
-
+/* =========================ABOUT PAGE========================= */
 .about-page {
     max-width: 1000px;
     margin: 0 auto;
@@ -527,10 +569,7 @@ ABOUT PAGE
     color: #777777;
 }
 
-/* =========================
-ABOUT CARDS
-========================= */
-
+/* =========================ABOUT CARDS========================= */
 .about-card {
     background-color: #ffffff;
     border: 4px solid #222222;
@@ -558,10 +597,7 @@ ABOUT CARDS
     margin-bottom: 0;
 }
 
-/* =========================
-PROFILE
-========================= */
-
+/* =========================PROFILE========================= */
 .about-profile {
     display: flex;
     align-items: center;
@@ -572,26 +608,17 @@ PROFILE
     width: 140px;
     height: 140px;
     flex-shrink: 0;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     background-color: #d6e8ff;
-
     border: 4px solid #4d8dcc;
     border-radius: 20px;
-
     font-size: 70px;
-
     box-shadow: 6px 6px 0 #4d8dcc;
-
 }
 
-/* =========================
-CARD HEADINGS
-========================= */
-
+/* =========================CARD HEADINGS========================= */
 .card-heading {
     display: flex;
     align-items: center;
@@ -606,26 +633,17 @@ CARD HEADINGS
 .card-icon {
     width: 55px;
     height: 55px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     background-color: #eeeeee;
-
     border: 3px solid #222222;
     border-radius: 12px;
-
     font-size: 28px;
-
     box-shadow: 4px 4px 0 #222222;
-
 }
 
-/* =========================
-SKILLS
-========================= */
-
+/* =========================SKILLS========================= */
 .skills {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -635,18 +653,12 @@ SKILLS
 
 .skill {
     padding: 20px 10px;
-
     background-color: #f5f5f5;
-
     border: 3px solid #222222;
     border-radius: 12px;
-
     text-align: center;
-
     box-shadow: 4px 4px 0 #bbbbbb;
-
     transition: 0.2s;
-
 }
 
 .skill:hover {
@@ -666,10 +678,7 @@ SKILLS
     font-size: 13px;
 }
 
-/* =========================
-ABOUT GAMES
-========================= */
-
+/* =========================ABOUT GAMES========================= */
 .about-games {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -680,16 +689,11 @@ ABOUT GAMES
     display: flex;
     align-items: center;
     gap: 20px;
-
     padding: 20px;
-
     background-color: #f7f7f7;
-
     border: 3px solid #222222;
     border-radius: 13px;
-
     transition: 0.2s;
-
 }
 
 .about-game:hover {
@@ -700,15 +704,11 @@ ABOUT GAMES
     width: 75px;
     height: 75px;
     flex-shrink: 0;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     border-radius: 12px;
-
     font-size: 42px;
-
 }
 
 .cookie-about {
@@ -740,35 +740,23 @@ ABOUT GAMES
     margin: 0;
 }
 
-/* =========================
-FUTURE
-========================= */
-
+/* =========================FUTURE========================= */
 .future-about {
     background-color: #fafafa;
 }
 
 .coming-soon {
     display: inline-block;
-
     margin-top: 15px;
     padding: 10px 16px;
-
     background-color: #eeeeee;
-
     border: 3px solid #888888;
     border-radius: 8px;
-
     font-size: 16px;
-
     color: #666666;
-
 }
 
-/* =========================
-BIG MESSAGE
-========================= */
-
+/* =========================BIG MESSAGE========================= */
 .big-message {
     text-align: center;
     padding: 40px 20px;
@@ -781,78 +769,47 @@ BIG MESSAGE
 
 .big-message p {
     margin-top: 10px;
-
     font-family: Arial, sans-serif;
-
     font-size: 17px;
     color: #777777;
-
 }
 
 .biggest-bird {
     display: inline-block;
-
     margin-top: 15px;
     padding: 15px 25px;
-
     background-color: #252525;
-
     color: white;
-
     border: 4px solid #111111;
     border-radius: 12px;
-
     font-size: 22px;
-
     box-shadow: 5px 5px 0 #888888;
-
 }
 
-/* =========================
-BACK BUTTON
-========================= */
-
+/* =========================BACK BUTTON========================= */
 .about-home-button {
     display: block;
-
     width: fit-content;
-
     margin: 10px auto 45px;
-
     padding: 13px 25px;
-
     background-color: #4d8dcc;
-
     color: white;
-
     border: 3px solid #222222;
     border-radius: 9px;
-
     font-size: 19px;
-
     text-decoration: none;
-
     box-shadow: 4px 4px 0 #222222;
-
     transition: 0.2s;
-
 }
 
 .about-home-button:hover {
     background-color: #6fa9e3;
-
     transform: translate(-2px, -2px);
-
     box-shadow: 6px 6px 0 #222222;
-
 }
 
-/* =========================
-ABOUT MOBILE
-========================= */
-
+/* =========================ABOUT MOBILE========================= */
 @media screen and (max-width: 768px) {
-
     .about-page {
         padding: 45px 15px;
     }
@@ -877,12 +834,9 @@ ABOUT MOBILE
     .about-games {
         grid-template-columns: 1fr;
     }
-
-
 }
 
 @media screen and (max-width: 450px) {
-
     .about-title h1 {
         font-size: 40px;
     }
@@ -911,5 +865,4 @@ ABOUT MOBILE
     .biggest-bird {
         font-size: 17px;
     }
-
 }
